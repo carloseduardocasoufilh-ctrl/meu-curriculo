@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículo Vitae - Carlos Eduardo Casu Filho</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1 id="nome">Carlos Eduardo Casu Filho</h1>
+      <figure>
+        <img
+          src="imagens/carlos_terno.jpeg"
+          alt="Foto de perfil de Carlos Eduardo Casu Filho"
+          width="350"
+          height="350"
+        />
+        <figcaption>Carlos Eduardo Casu Filho</figcaption>
+      </figure>
+      <p>Estudante de ADS - Análise e Desenvolvimento de Sistemas</p>
+    </header>
+
+    <main>
+      <section class="resumo">
+        <h2>Resumo</h2>
+        <p>
+          Sou estudante de Análise e Desenvolvimento de Sistemas na UTFPR,
+          campus Cornélio Procópio, e pretendo seguir carreira na área de TI.
+          Tenho interesse particular em Engenharia de Software e Engenharia de
+          Computação, mas ainda estou descobrindo qual área quero aprofundar
+          meus estudos.
+        </p>
+      </section>
+
+      <section class="ods">
+        <h2>ODS que pretendo contribuir</h2>
+        <figure>
+          <img
+            src="imagens/ods13.webp"
+            alt="ODS 13 - Ação Contra a Mudança Global do Clima"
+            width="300"
+          />
+          <figcaption>
+            ODS 13 - Ação Contra a Mudança Global do Clima
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="informacoes-contato">
+        <h2>Informações de Contato</h2>
+        <address>
+          <p>
+            <img
+              src="icones/icon-telefone.jpg"
+              alt="Ícone de telefone"
+              width="20"
+              height="20"
+            />
+            <strong>Telefone Particular:</strong> +55 (67) 9 9871-3374
+          </p>
+          <p>
+            <img
+              src="icones/icon-email.webp"
+              alt="Ícone de email"
+              width="20"
+              height="20"
+            />
+            <strong>Email Particular:</strong> carloseduardocasoufilh@gmail.com
+          </p>
+          <p>
+            <img
+              src="icones/icon-linkedin.png"
+              alt="Ícone do Linkedin"
+              width="20"
+              height="20"
+            />
+            <a
+              href="https://www.linkedin.com/in/carlos-eduardo-casu-filho-3b7b74413/"
+              target="_blank"
+              ><strong>Linkedin</strong></a
+            >
+          </p>
+          <p>
+            <img
+              src="icones/icon-github.png"
+              alt="Ícone do GitHub"
+              width="20"
+              height="20"
+            />
+            <a
+              href="https://github.com/carloseduardocasoufilh-ctrl"
+              target="_blank"
+              ><strong>GitHub</strong></a
+            >
+          </p>
+        </address>
+      </section>
+
+      <section class="formacao">
+        <h2>Formações Acadêmicas</h2>
+        <ul>
+          <li>
+            Ensino Superior em andamento – Análise e Desenvolvimento de Sistemas
+            – UTFPR (Cursando)
+          </li>
+          <li>
+            Ensino Médio Completo (2025) – Colégio Estadual Machado de Assis
+          </li>
+        </ul>
+      </section>
+
+      <section class="experiencia">
+        <h2>Experiência Profissional</h2>
+        <ul>
+          <li>
+            Office Boy e Auxiliar Geral de Escritório - Escritório Ipiranga em
+            Sertanópolis (Março de 2026 - Atuando)
+          </li>
+          <li>
+            Atendente e Ajudante Geral - Lanchonete e Pizzaria Kero Lanche em
+            Sertanópolis (Há cerca de 2 anos - Atuando)
+          </li>
+          <li>
+            Estágio na Prefeitura Municipal de Sertanópolis - Setor De Protocolo
+            e Assessoria (Maio a Novembro)
+          </li>
+        </ul>
+      </section>
+
+      <section class="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+          <li>Habilidades em linguagem C</li>
+          <li>Criação de Prompts para IA</li>
+          <li>Trabalho em Equipe</li>
+          <li>Resolução de Problemas</li>
+          <li>HTML e CSS básicos</li>
+          <li>Conhecimento em JavaScript</li>
+          <li>Pacote Office Completo</li>
+        </ul>
+      </section>
+
+      <section class="idiomas">
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Português - Nativo</li>
+          <li>Inglês - Intermediário</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Currículo atualizado em setembro de 2026</p>
+    </footer>
+
+    <button id="btnAbrir">Enviar informações de contato</button>
+
+    <dialog id="modalContato">
+      <form method="dialog">
+        <p>
+          <label for="modalNome">Nome Completo:</label>
+          <input type="text" id="modalNome" name="nome" />
+        </p>
+
+        <p>
+          <label for="modalInstagram">Link para o Instagram:</label>
+          <input
+            type="url"
+            id="modalInstagram"
+            name="instagram"
+            placeholder="https://instagram.com/seu_usuario"
+          />
+        </p>
+
+        <p>
+          <label for="modalWhatsapp">Número do WhatsApp:</label>
+          <input
+            type="tel"
+            id="modalWhatsapp"
+            name="whatsapp"
+            placeholder="(00) 00000-0000"
+          />
+        </p>
+
+        <p>
+          <button type="submit" value="enviar">Enviar</button>
+          <button type="submit" value="fechar">Fechar</button>
+        </p>
+      </form>
+    </dialog>
+
+    <script>
+      // abre o modal de contato ao clicar no botão
+      const btnAbrir = document.getElementById("btnAbrir");
+      const modalContato = document.getElementById("modalContato");
+
+      btnAbrir.addEventListener("click", function () {
+        modalContato.showModal();
+      });
+    </script>
+  </body>
+</html>
