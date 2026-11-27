@@ -1,3 +1,305 @@
+:root {
+    --azul-escuro: #0b3b60;
+    --azul: #1e6fb8;
+    --ciano: #25c5da;
+    --fundo: #e8f3fd;
+    --texto: #1f2d3a;
+    --cinza: #5b6b7a;
+    --branco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    max-width: 980px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px 30px;
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul));
+    color: var(--branco);
+    border-radius: 18px 18px 0 0;
+}
+
+#nome {
+    order: 2;
+    margin: 16px 0 0;
+    font-size: 2.2rem;
+    letter-spacing: 0.5px;
+}
+
+header figure {
+    order: 1;
+    margin: 0;
+}
+
+header img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--ciano);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+header figcaption {
+    display: none;
+}
+
+header p {
+    order: 3;
+    margin: 4px 0 0;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+        "contato resumo"
+        "habilidades formacao"
+        "idiomas experiencia"
+        "ods ods";
+    gap: 20px;
+    padding: 24px;
+    background-color: var(--branco);
+    box-shadow: 0 10px 30px rgba(11, 59, 96, 0.12);
+}
+
+.resumo { grid-area: resumo; }
+.informacoes-contato { grid-area: contato; }
+.formacao { grid-area: formacao; }
+.experiencia { grid-area: experiencia; }
+.habilidades { grid-area: habilidades; }
+.idiomas { grid-area: idiomas; }
+.ods { grid-area: ods; }
+
+main section {
+    padding: 18px 20px;
+    border-radius: 12px;
+    background-color: #f6fafe;
+    border-left: 4px solid var(--ciano);
+}
+
+main h2 {
+    margin: 0 0 10px;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--azul-escuro);
+}
+
+.resumo {
+    background-color: var(--ciano);
+    border-left-color: var(--azul-escuro);
+}
+
+.resumo p {
+    margin: 0;
+}
+
+main ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+.habilidades ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.habilidades li {
+    margin: 0;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    border-radius: 20px;
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+address {
+    font-style: normal;
+}
+
+address p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 10px;
+    font-size: 0.9rem;
+    word-break: break-word;
+}
+
+address img {
+    border-radius: 4px;
+}
+
+.ods {
+    text-align: center;
+}
+
+.ods figure {
+    margin: 0;
+}
+
+.ods img {
+    max-width: 220px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.ods figcaption {
+    margin-top: 6px;
+    color: var(--cinza);
+    font-size: 0.9rem;
+}
+
+a {
+    color: var(--azul);
+    text-decoration: none;
+}
+
+a[target="_blank"] {
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+footer {
+    padding: 14px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--branco);
+    background-color: var(--azul-escuro);
+    border-radius: 0 0 18px 18px;
+}
+
+footer p {
+    margin: 0;
+}
+
+#btnAbrir {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--ciano);
+    color: var(--azul-escuro);
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+#btnAbrir:hover {
+    transform: translateY(-3px);
+}
+
+dialog {
+    width: min(90%, 420px);
+    padding: 24px;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+dialog::backdrop {
+    background-color: rgba(11, 59, 96, 0.5);
+}
+
+dialog label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: var(--azul-escuro);
+}
+
+dialog input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c5d6e6;
+    border-radius: 8px;
+}
+
+dialog input:focus {
+    outline: 2px solid var(--ciano);
+}
+
+dialog button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+dialog button[value="enviar"] {
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+dialog button[value="fechar"] {
+    background-color: #e3ebf3;
+    color: var(--texto);
+}
+
+input, textarea, button, select {
+    font-family: inherit;
+}
+
+@media (max-width: 720px) {
+    body {
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    header,
+    footer {
+        border-radius: 0;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "resumo"
+            "contato"
+            "formacao"
+            "experiencia"
+            "habilidades"
+            "idiomas"
+            "ods";
+        padding: 16px;
+    }
+
+    #nome {
+        font-size: 1.7rem;
+    }
+}
 body {
     font-family: Arial, sans-serif;
     max-width: 800px;
